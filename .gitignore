@@ -6,6 +6,7 @@ out/
 !**/src/test/**/out/
 .kotlin
 /lib
+target/
 
 ### Eclipse ###
 .apt_generated
