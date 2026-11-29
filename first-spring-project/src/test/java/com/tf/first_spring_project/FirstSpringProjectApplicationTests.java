@@ -1,13 +1,13 @@
-package com.tf.firstrestapi;
+package com.tf.first_spring_project;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class FirstRestApiApplicationTests {
+class FirstSpringProjectApplicationTests {
 
-    @Test
-    void contextLoads() {
-    }
+	@Test
+	void contextLoads() {
+	}
 
 }
