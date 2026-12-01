@@ -55,26 +55,32 @@ src/main/java/com/tf/restapispring/
 
 ### 1. Create a Product (`POST /api/v1/products`)
 Creating a new product returns HTTP `201 Created` with the generated ID.
+
 ![Create Product](./images/create-product.png)
 
 ### 2. Retrieve All Products (`GET /api/v1/products`)
 Fetching all stored products returns a JSON array with HTTP `200 OK`.
+
 ![Get All Products](./images/get-all-products.png)
 
 ### 3. Retrieve Product by ID (`GET /api/v1/products/{id}`)
 Querying a specific product by its ID returns its details (`200 OK`).
+
 ![Get Product By ID](./images/get-product-by-id.png)
 
 ### 4. Update an Existing Product (`PUT /api/v1/products/{id}`)
 Updating a product's name persists the change and returns the updated object (`200 OK`).
+
 ![Update Product](./images/update-product.png)
 
 ### 5. Exception Handling (`404 Not Found`)
 Requesting a non-existent product ID triggers `@ControllerAdvice` and returns a clean `404` error message.
+
 ![404 Not Found Error](./images/error-404-not-found.png)
 
 ### 6. In-Memory Database Verification (H2 Console)
 Inspecting the `PRODUCTS` table in the H2 web console confirms records are persisted via Spring Data JPA.
+
 ![H2 Database Table](./images/h2-database.png)
 
 ## How to Run & Test
